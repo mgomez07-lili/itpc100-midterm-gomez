@@ -1,0 +1,50 @@
+body {
+  background: linear-gradient(135deg, #fedeeb 0%, #ffebed 50%, #d6d6b2 100%);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  font-family: "Playfair Display", "Georgia", serif;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem 1rem;
+}
+
+header {
+  text-align: center;
+  padding: 5rem 2rem 3rem;
+}
+
+header h1 {
+  font-size: 4rem;
+  margin: 0 0 0.8rem 0;
+  background: linear-gradient(45deg, #c2185b, #ffd700);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+header p {
+  font-size: 1.4rem;
+  margin: 0;
+  color: #c2185b;
+  font-weight: 300;
+  letter-spacing: 1px;
+}
+
+footer {
+  text-align: center;
+  padding: 3rem 2rem;
+  color: #8b5a2b;
+}
+
+footer p {
+  margin: 0 0 2rem 0;
+  font-size: 1.1rem;
+  font-style: italic;
+}
